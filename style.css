@@ -1,0 +1,30 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #005eff;
+    background-color: #000000;
+}
+
+a {
+    color: rgb(191, 0, 255);
+    text-decoration: underline;
+    text-underline-offset: 5px;
+    cursor: pointer;
+    text-align: left;
+    display: block;
+    transition:transform 0.3s ease;
+    position: absolute;
+   
+
+}
+
+a:hover {
+    transform: scale(1.5);
+}
+img {
+    width: auto;
+    height: 820px;
+
+    position: relative;
+    left: 500px;
+    top: -190px;
+}
